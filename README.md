@@ -8,6 +8,7 @@ Calgary, Alberta &nbsp;·&nbsp; Founder, [Armontsys](https://www.armontsys.com) 
 
 [![Website](https://img.shields.io/badge/armontsys.com-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://www.armontsys.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielmontecillo/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:daniel.montecillo@armontsys.com)
 
 </div>
 
