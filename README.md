@@ -4,6 +4,8 @@
 
 **Software Engineer &nbsp;·&nbsp; Systems Architect &nbsp;·&nbsp; Former Trauma and ICU Nurse**
 
+`Python` &nbsp; `Rust` &nbsp; `Swift` &nbsp; `C#`
+
 Calgary, Alberta &nbsp;·&nbsp; Founder, [Armontsys](https://www.armontsys.com) &nbsp;·&nbsp; Open to collaboration
 
 [![Website](https://img.shields.io/badge/armontsys.com-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://www.armontsys.com)
@@ -21,11 +23,19 @@ I'm a software engineer and systems architect with extensive professional experi
 My years in critical care still shape how I engineer. Systems should fail safely, surface problems early and stay clear for the people relying on them under pressure.
 
 - **Systems architecture.** Multi-service platforms with clear boundaries between APIs, storefronts, admin apps and back-office systems. Multi-tenant data isolation, offline-first mobile sync, and infrastructure defined as code.
-- **Rust.** High-throughput API services on Axum and Tokio, ported from Python with behaviour held identical by tests, plus data-processing tools where speed and correctness both matter.
 - **Field-to-quote platforms.** At [Prezizion](https://www.prezizion.com), I architected a multi-tenant platform for window-shutter dealers. It spans a native iPad app that measures openings on site and works offline, a dealer and admin web portal, and a backend that turns measurements into make sizes, product selections, price lists and quotes.
 - **Commerce platforms.** Django REST APIs, Next.js storefronts and admin apps, and a back-office CRM. Rule-driven pricing engines with tiered and area-based rates, quote lifecycles, and rounding and tax rules that hold up to an accountant.
 - **Integrations.** Freight (MachShip), accounting (Xero), payments, FileMaker and third-party APIs, each behind typed boundaries with tests at the seams.
 - **Engineering discipline.** Strict type checking, coverage gates that only ratchet up, CI on every change, and security defaults like HSTS and brute-force lockout configured from day one.
+
+### Core languages
+
+| Language | Where I use it |
+|---|---|
+| **Python** | Production Django and Django REST Framework platforms: pricing engines, order and quote pipelines, Celery workloads, and typed SDKs like [machship-sdk](https://github.com/Leggendario12/machship-sdk). Strictly type-checked, with coverage held at 100%. |
+| **Rust** | High-throughput API services on Axum and Tokio, ported from Python with behaviour held identical by tests, plus data-processing tools where speed and correctness both matter. |
+| **Swift** | Native iPad apps for field work, built to measure on site, work fully offline and sync reliably once they're back online. |
+| **C#** | ASP.NET Core and .NET backends with PostgreSQL through EF Core, OpenAPI-first contracts, and integration tests against real infrastructure. |
 
 ### Featured
 
