@@ -2,7 +2,7 @@
 
 # Daniel Montecillo
 
-**Software Engineer &nbsp;·&nbsp; Systems Architect &nbsp;·&nbsp; Trauma and ICU Nurse**
+**Software Engineer &nbsp;·&nbsp; Systems Architect &nbsp;·&nbsp; Former Trauma and ICU Nurse**
 
 Calgary, Alberta &nbsp;·&nbsp; Founder, [Armontsys](https://www.armontsys.com) &nbsp;·&nbsp; Open to collaboration
 
@@ -16,9 +16,9 @@ Calgary, Alberta &nbsp;·&nbsp; Founder, [Armontsys](https://www.armontsys.com) 
 
 ### About
 
-I'm a software engineer and systems architect who also works as a trauma and ICU nurse. I design and ship production systems end to end, from the architecture and database schema through to the APIs, the apps and the infrastructure underneath. I build B2B platforms where a transaction is never one SKU and one price. It's a measurement, a quote, a price matrix, freight and an invoice that has to match the accounting system.
+I'm a software engineer and systems architect with extensive professional experience building production software, and a former trauma and ICU nurse. I design and ship production systems end to end, from the architecture and database schema through to the APIs, the apps and the infrastructure underneath. I build B2B platforms where a transaction is never one SKU and one price. It's a measurement, a quote, a price matrix, freight and an invoice that has to match the accounting system.
 
-Critical care shapes how I engineer. Systems should fail safely, surface problems early and stay clear for the people relying on them under pressure.
+My years in critical care still shape how I engineer. Systems should fail safely, surface problems early and stay clear for the people relying on them under pressure.
 
 - **Systems architecture.** Multi-service platforms with clear boundaries between APIs, storefronts, admin apps and back-office systems. Multi-tenant data isolation, offline-first mobile sync, and infrastructure defined as code.
 - **Rust.** High-throughput API services on Axum and Tokio, ported from Python with behaviour held identical by tests, plus data-processing tools where speed and correctness both matter.
