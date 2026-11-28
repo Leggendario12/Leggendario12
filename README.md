@@ -2,7 +2,7 @@
 
 # Daniel Montecillo
 
-**Full-stack engineer building B2B commerce platforms: pricing engines, order pipelines and the integrations that tie them together.**
+**Software Engineer &nbsp;·&nbsp; Systems Architect &nbsp;·&nbsp; Trauma and ICU Nurse**
 
 Calgary, Alberta &nbsp;·&nbsp; Founder, [Armontsys](https://www.armontsys.com) &nbsp;·&nbsp; Open to collaboration
 
@@ -16,10 +16,14 @@ Calgary, Alberta &nbsp;·&nbsp; Founder, [Armontsys](https://www.armontsys.com) 
 
 ### About
 
-I design and ship production systems end to end, from the database schema to the storefront. Most of my work is in commerce for print and branded merchandise, where an order isn't one SKU and one price. It's a quote, a price matrix, freight and an invoice that has to match the accounting system.
+I'm a software engineer and systems architect who also works as a trauma and ICU nurse. I design and ship production systems end to end, from the architecture and database schema through to the APIs, the apps and the infrastructure underneath. I build B2B platforms where a transaction is never one SKU and one price. It's a measurement, a quote, a price matrix, freight and an invoice that has to match the accounting system.
 
-- **Platform engineering.** Multi-service platforms with a Django REST API at the core, Next.js storefronts and admin apps, a back-office CRM, and Rust services where throughput matters.
-- **Pricing and quoting.** Rule-driven pricing engines, with tiered and area-based rates, quote lifecycles, and rounding and tax rules that hold up to an accountant.
+Critical care shapes how I engineer. Systems should fail safely, surface problems early and stay clear for the people relying on them under pressure.
+
+- **Systems architecture.** Multi-service platforms with clear boundaries between APIs, storefronts, admin apps and back-office systems. Multi-tenant data isolation, offline-first mobile sync, and infrastructure defined as code.
+- **Rust.** High-throughput API services on Axum and Tokio, ported from Python with behaviour held identical by tests, plus data-processing tools where speed and correctness both matter.
+- **Field-to-quote platforms.** At [Prezizion](https://www.prezizion.com), I architected a multi-tenant platform for window-shutter dealers. It spans a native iPad app that measures openings on site and works offline, a dealer and admin web portal, and a backend that turns measurements into make sizes, product selections, price lists and quotes.
+- **Commerce platforms.** Django REST APIs, Next.js storefronts and admin apps, and a back-office CRM. Rule-driven pricing engines with tiered and area-based rates, quote lifecycles, and rounding and tax rules that hold up to an accountant.
 - **Integrations.** Freight (MachShip), accounting (Xero), payments, FileMaker and third-party APIs, each behind typed boundaries with tests at the seams.
 - **Engineering discipline.** Strict type checking, coverage gates that only ratchet up, CI on every change, and security defaults like HSTS and brute-force lockout configured from day one.
 
@@ -50,9 +54,9 @@ Django admin dashboard template built on the Now UI design system, a starting po
 
 | | |
 |---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
-| **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Axum](https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white) ![Directus](https://img.shields.io/badge/Directus-263238?style=flat-square&logo=directus&logoColor=white) |
-| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
+| **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Axum](https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white) ![Tokio](https://img.shields.io/badge/Tokio-000000?style=flat-square&logo=rust&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Directus](https://img.shields.io/badge/Directus-263238?style=flat-square&logo=directus&logoColor=white) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![SwiftUI](https://img.shields.io/badge/iOS_/_iPadOS-000000?style=flat-square&logo=apple&logoColor=white) |
 | **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
 | **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | **Quality** | ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black) ![Pyright](https://img.shields.io/badge/Pyright-1F6FEB?style=flat-square&logoColor=white) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white) |
